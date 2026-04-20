@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nombre": "Café Etiopía Yirgacheffe - 250g", "precio": 14500, "categoria": "café" },
+  { "id": 2, "nombre": "Café Colombia Supremo - 250g", "precio": 12000, "categoria": "café" },
+  { "id": 3, "nombre": "Prensa Francesa Premium", "precio": 25000, "categoria": "accesorio" },
+  { "id": 4, "nombre": "Molino Manual de Precisión", "precio": 45000, "categoria": "accesorio" }
+]
